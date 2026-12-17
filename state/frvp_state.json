@@ -26,10 +26,11 @@
   ],
   "completed": [
     "2026-11",
-    "2026-10"
+    "2026-10",
+    "2026-09"
   ],
   "skipped": [],
-  "last_run_utc": "2026-12-17 15:50 UTC",
+  "last_run_utc": "2026-12-17 20:49 UTC",
   "vol_mode_5m": "tpo_proxy",
   "vol_mode_1h": "tpo_proxy"
 }
