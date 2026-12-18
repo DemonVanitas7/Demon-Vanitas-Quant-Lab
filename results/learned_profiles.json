@@ -1,69 +1,69 @@
 {
   "engine_version": "v2_full_playbook",
-  "updated_utc": "2026-12-18 13:33 UTC",
-  "months_completed": 8,
+  "updated_utc": "2026-12-18 15:21 UTC",
+  "months_completed": 10,
   "overall": {
     "X1_FIXED_2R": {
-      "trades": 532,
-      "wr_pct": 27.1,
-      "exp_r": -0.188,
-      "net_r": -100.0,
-      "pf": 0.74,
-      "max_dd_r": 118.0
+      "trades": 713,
+      "wr_pct": 28.2,
+      "exp_r": -0.154,
+      "net_r": -110.0,
+      "pf": 0.79,
+      "max_dd_r": 132.0
     },
     "X2_DEFAULT": {
-      "trades": 532,
-      "wr_pct": 27.1,
-      "exp_r": -0.118,
-      "net_r": -63.0,
-      "pf": 0.84,
-      "max_dd_r": 83.69
+      "trades": 713,
+      "wr_pct": 28.2,
+      "exp_r": -0.106,
+      "net_r": -75.8,
+      "pf": 0.85,
+      "max_dd_r": 104.77
     },
     "X4_ADAPTIVE": {
-      "trades": 532,
-      "wr_pct": 25.4,
-      "exp_r": -0.089,
-      "net_r": -47.23,
-      "pf": 0.87,
-      "max_dd_r": 74.34
+      "trades": 713,
+      "wr_pct": 26.4,
+      "exp_r": -0.08,
+      "net_r": -57.14,
+      "pf": 0.88,
+      "max_dd_r": 95.9
     }
   },
   "pairs": {
     "ETH/USD": {
       "best_exit": "X4_ADAPTIVE",
       "metrics": {
-        "trades": 115,
-        "wr_pct": 30.4,
-        "exp_r": 0.238,
-        "net_r": 27.38,
-        "pf": 1.38,
+        "trades": 154,
+        "wr_pct": 32.5,
+        "exp_r": 0.232,
+        "net_r": 35.73,
+        "pf": 1.37,
         "max_dd_r": 14.74
       },
       "gate_status": "PASS",
       "score_modifier": 5,
       "strategies": {
         "EMA13_PULLBACK": {
-          "trades": 90,
-          "wr_pct": 28.9,
-          "exp_r": 0.204,
-          "net_r": 18.35,
-          "pf": 1.32,
+          "trades": 120,
+          "wr_pct": 30.8,
+          "exp_r": 0.22,
+          "net_r": 26.38,
+          "pf": 1.34,
           "max_dd_r": 13.69
         },
         "EMA55_RETEST": {
-          "trades": 20,
-          "wr_pct": 35.0,
-          "exp_r": 0.432,
-          "net_r": 8.64,
-          "pf": 1.79,
-          "max_dd_r": 5.0
+          "trades": 28,
+          "wr_pct": 35.7,
+          "exp_r": 0.259,
+          "net_r": 7.24,
+          "pf": 1.45,
+          "max_dd_r": 6.0
         },
         "SMC_OB_FVG": {
-          "trades": 5,
-          "wr_pct": 40.0,
-          "exp_r": 0.078,
-          "net_r": 0.39,
-          "pf": 1.13,
+          "trades": 6,
+          "wr_pct": 50.0,
+          "exp_r": 0.352,
+          "net_r": 2.11,
+          "pf": 1.7,
           "max_dd_r": 2.0
         }
       },
@@ -77,42 +77,44 @@
     "EUR/USD": {
       "best_exit": "X1_FIXED_2R",
       "metrics": {
-        "trades": 77,
-        "wr_pct": 23.4,
-        "exp_r": -0.299,
-        "net_r": -23.0,
-        "pf": 0.61,
-        "max_dd_r": 27.0
+        "trades": 103,
+        "wr_pct": 25.2,
+        "exp_r": -0.243,
+        "net_r": -25.0,
+        "pf": 0.68,
+        "max_dd_r": 31.0
       },
       "gate_status": "FAIL",
       "score_modifier": -8,
       "strategies": {
         "EMA13_PULLBACK": {
-          "trades": 66,
-          "wr_pct": 22.7,
-          "exp_r": -0.318,
-          "net_r": -21.0,
-          "pf": 0.59,
-          "max_dd_r": 24.0
+          "trades": 86,
+          "wr_pct": 23.3,
+          "exp_r": -0.302,
+          "net_r": -26.0,
+          "pf": 0.61,
+          "max_dd_r": 29.0
         },
         "EMA55_RETEST": {
-          "trades": 5,
-          "wr_pct": 40.0,
-          "exp_r": 0.2,
-          "net_r": 1.0,
-          "pf": 1.33,
+          "trades": 8,
+          "wr_pct": 50.0,
+          "exp_r": 0.5,
+          "net_r": 4.0,
+          "pf": 2.0,
           "max_dd_r": 2.0
         },
         "SMC_OB_FVG": {
-          "trades": 6,
-          "wr_pct": 16.7,
-          "exp_r": -0.5,
+          "trades": 9,
+          "wr_pct": 22.2,
+          "exp_r": -0.333,
           "net_r": -3.0,
-          "pf": 0.4,
-          "max_dd_r": 4.0
+          "pf": 0.57,
+          "max_dd_r": 6.0
         }
       },
-      "boost_tags": [],
+      "boost_tags": [
+        "EMA55_CLEAN_RETEST"
+      ],
       "avoid_tags": [
         "EMA13_STRONG_TREND",
         "SMC_OB_FVG"
@@ -121,78 +123,78 @@
     "GBP/JPY": {
       "best_exit": "X4_ADAPTIVE",
       "metrics": {
-        "trades": 86,
-        "wr_pct": 19.8,
-        "exp_r": -0.369,
-        "net_r": -31.77,
-        "pf": 0.53,
-        "max_dd_r": 34.63
+        "trades": 110,
+        "wr_pct": 23.6,
+        "exp_r": -0.273,
+        "net_r": -30.04,
+        "pf": 0.64,
+        "max_dd_r": 35.12
       },
       "gate_status": "FAIL",
       "score_modifier": -8,
       "strategies": {
         "EMA13_PULLBACK": {
-          "trades": 69,
-          "wr_pct": 20.3,
-          "exp_r": -0.435,
-          "net_r": -30.0,
-          "pf": 0.45,
+          "trades": 89,
+          "wr_pct": 24.7,
+          "exp_r": -0.316,
+          "net_r": -28.16,
+          "pf": 0.58,
           "max_dd_r": 33.77
         },
         "EMA55_RETEST": {
-          "trades": 14,
-          "wr_pct": 21.4,
-          "exp_r": 0.088,
-          "net_r": 1.23,
-          "pf": 1.12,
-          "max_dd_r": 4.0
+          "trades": 17,
+          "wr_pct": 23.5,
+          "exp_r": 0.125,
+          "net_r": 2.12,
+          "pf": 1.18,
+          "max_dd_r": 6.0
         },
         "SMC_OB_FVG": {
-          "trades": 3,
+          "trades": 4,
           "wr_pct": 0.0,
           "exp_r": -1.0,
-          "net_r": -3.0,
+          "net_r": -4.0,
           "pf": 0.0,
-          "max_dd_r": 3.0
+          "max_dd_r": 4.0
         }
       },
       "boost_tags": [
-        "EMA55_CLEAN_RETEST"
+        "EMA55_RETEST"
       ],
       "avoid_tags": [
         "EMA13_PULLBACK",
         "EMA13_STRONG_TREND",
-        "EMA55_RETEST"
+        "SMC_OB_FVG"
       ]
     },
     "GBP/USD": {
       "best_exit": "X4_ADAPTIVE",
       "metrics": {
-        "trades": 82,
-        "wr_pct": 23.2,
-        "exp_r": -0.206,
-        "net_r": -16.91,
-        "pf": 0.71,
-        "max_dd_r": 26.18
+        "trades": 116,
+        "wr_pct": 23.3,
+        "exp_r": -0.235,
+        "net_r": -27.26,
+        "pf": 0.67,
+        "max_dd_r": 34.15
       },
       "gate_status": "FAIL",
       "score_modifier": -8,
       "strategies": {
         "EMA13_PULLBACK": {
-          "trades": 69,
-          "wr_pct": 23.2,
-          "exp_r": -0.218,
-          "net_r": -15.03,
-          "pf": 0.7,
-          "max_dd_r": 20.41
+          "trades": 101,
+          "wr_pct": 23.8,
+          "exp_r": -0.231,
+          "net_r": -23.38,
+          "pf": 0.68,
+          "max_dd_r": 30.27
         },
         "EMA55_RETEST": {
-          "trades": 7,
+          "trades": 9,
           "wr_pct": 0.0,
           "exp_r": -1.0,
-          "net_r": -7.0,
+          "net_r": -9.0,
           "pf": 0.0,
-          "max_dd_r": 7.0
+          "max_dd_r": 9.0
         },
         "SMC_OB_FVG": {
           "trades": 6,
@@ -209,36 +211,37 @@
       "avoid_tags": [
         "EMA13_PULLBACK",
         "EMA13_STRONG_TREND",
-        "EMA55_CLEAN_RETEST"
+        "EMA55_CLEAN_RETEST",
+        "EMA55_RETEST"
       ]
     },
     "USD/JPY": {
       "best_exit": "X4_ADAPTIVE",
       "metrics": {
-        "trades": 77,
-        "wr_pct": 22.1,
-        "exp_r": -0.247,
-        "net_r": -19.01,
-        "pf": 0.68,
-        "max_dd_r": 22.72
+        "trades": 109,
+        "wr_pct": 23.9,
+        "exp_r": -0.242,
+        "net_r": -26.4,
+        "pf": 0.67,
+        "max_dd_r": 30.11
       },
       "gate_status": "FAIL",
       "score_modifier": -8,
       "strategies": {
         "EMA13_PULLBACK": {
-          "trades": 67,
-          "wr_pct": 22.4,
-          "exp_r": -0.225,
-          "net_r": -15.1,
-          "pf": 0.7,
-          "max_dd_r": 20.15
+          "trades": 97,
+          "wr_pct": 23.7,
+          "exp_r": -0.238,
+          "net_r": -23.05,
+          "pf": 0.68,
+          "max_dd_r": 28.1
         },
         "EMA55_RETEST": {
-          "trades": 7,
-          "wr_pct": 28.6,
-          "exp_r": -0.13,
-          "net_r": -0.91,
-          "pf": 0.82,
+          "trades": 9,
+          "wr_pct": 33.3,
+          "exp_r": -0.039,
+          "net_r": -0.35,
+          "pf": 0.94,
           "max_dd_r": 4.0
         },
         "SMC_OB_FVG": {
@@ -258,39 +261,39 @@
     "XAU/USD": {
       "best_exit": "X4_ADAPTIVE",
       "metrics": {
-        "trades": 95,
-        "wr_pct": 32.6,
-        "exp_r": 0.202,
-        "net_r": 19.17,
-        "pf": 1.32,
-        "max_dd_r": 11.95
+        "trades": 121,
+        "wr_pct": 30.6,
+        "exp_r": 0.221,
+        "net_r": 26.77,
+        "pf": 1.34,
+        "max_dd_r": 14.42
       },
       "gate_status": "BORDERLINE",
       "score_modifier": 0,
       "strategies": {
         "EMA13_PULLBACK": {
-          "trades": 80,
+          "trades": 101,
           "wr_pct": 28.7,
-          "exp_r": 0.138,
-          "net_r": 11.03,
-          "pf": 1.21,
+          "exp_r": 0.234,
+          "net_r": 23.63,
+          "pf": 1.36,
           "max_dd_r": 11.0
         },
         "EMA55_RETEST": {
-          "trades": 7,
-          "wr_pct": 57.1,
-          "exp_r": 0.618,
-          "net_r": 4.33,
-          "pf": 2.44,
+          "trades": 8,
+          "wr_pct": 50.0,
+          "exp_r": 0.416,
+          "net_r": 3.33,
+          "pf": 1.83,
           "max_dd_r": 2.0
         },
         "SMC_OB_FVG": {
-          "trades": 8,
-          "wr_pct": 50.0,
-          "exp_r": 0.476,
-          "net_r": 3.81,
-          "pf": 1.95,
-          "max_dd_r": 3.0
+          "trades": 12,
+          "wr_pct": 33.3,
+          "exp_r": -0.016,
+          "net_r": -0.19,
+          "pf": 0.98,
+          "max_dd_r": 6.48
         }
       },
       "boost_tags": [
@@ -298,7 +301,9 @@
         "EMA55_RETEST",
         "SMC_OB_FVG"
       ],
-      "avoid_tags": []
+      "avoid_tags": [
+        "SMC_OTE_OB"
+      ]
     }
   }
 }

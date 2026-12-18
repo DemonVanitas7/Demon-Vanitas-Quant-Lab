@@ -33,11 +33,13 @@
     "2026-07",
     "2026-06",
     "2026-05",
-    "2026-04"
+    "2026-04",
+    "2026-03",
+    "2026-02"
   ],
   "skipped": [],
   "api_date_utc": "2026-12-18",
-  "api_calls_today": 54,
-  "last_forward_utc": "2026-12-18 10:15 UTC",
-  "last_run_utc": "2026-12-18 13:33 UTC"
+  "api_calls_today": 72,
+  "last_forward_utc": "2026-12-18 15:20 UTC",
+  "last_run_utc": "2026-12-18 15:21 UTC"
 }
