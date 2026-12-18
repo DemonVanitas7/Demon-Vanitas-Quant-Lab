@@ -1,0 +1,109 @@
+{
+  "engine_version": "v2_frvp_fast",
+  "updated_utc": "2026-12-18 09:55 UTC",
+  "months_completed": 2,
+  "months_total": 23,
+  "vol_mode": {
+    "5m": "tpo_proxy",
+    "1h": "tpo_proxy"
+  },
+  "sector_a_5m_intraday": {
+    "best_exit": "3R_StepTrail",
+    "best_metrics": {
+      "trades": 37,
+      "trades_per_month": 18.5,
+      "win_rate_pct": 18.9,
+      "expectancy_r": -0.382,
+      "net_r": -14.13,
+      "profit_factor": 0.5,
+      "max_dd_r": 16.13,
+      "avg_hold_hrs": 0.8,
+      "gate_status": "COLLECTING"
+    },
+    "variants": {
+      "3R_StepTrail": {
+        "trades": 37,
+        "trades_per_month": 18.5,
+        "win_rate_pct": 18.9,
+        "expectancy_r": -0.382,
+        "net_r": -14.13,
+        "profit_factor": 0.5,
+        "max_dd_r": 16.13,
+        "avg_hold_hrs": 0.8,
+        "gate_status": "COLLECTING"
+      },
+      "Fixed_2R": {
+        "trades": 37,
+        "trades_per_month": 18.5,
+        "win_rate_pct": 18.9,
+        "expectancy_r": -0.463,
+        "net_r": -17.13,
+        "profit_factor": 0.43,
+        "max_dd_r": 19.13,
+        "avg_hold_hrs": 0.8,
+        "gate_status": "COLLECTING"
+      },
+      "Fixed_1.5R": {
+        "trades": 37,
+        "trades_per_month": 18.5,
+        "win_rate_pct": 24.3,
+        "expectancy_r": -0.409,
+        "net_r": -15.13,
+        "profit_factor": 0.46,
+        "max_dd_r": 18.63,
+        "avg_hold_hrs": 0.8,
+        "gate_status": "COLLECTING"
+      }
+    }
+  },
+  "sector_b_1h_swing": {
+    "best_exit": "X4_Adaptive",
+    "best_metrics": {
+      "trades": 23,
+      "trades_per_month": 11.5,
+      "win_rate_pct": 34.8,
+      "expectancy_r": 0.019,
+      "net_r": 0.43,
+      "profit_factor": 1.03,
+      "max_dd_r": 7.75,
+      "avg_hold_hrs": 19.7,
+      "gate_status": "COLLECTING"
+    },
+    "variants": {
+      "X4_Adaptive": {
+        "trades": 23,
+        "trades_per_month": 11.5,
+        "win_rate_pct": 34.8,
+        "expectancy_r": 0.019,
+        "net_r": 0.43,
+        "profit_factor": 1.03,
+        "max_dd_r": 7.75,
+        "avg_hold_hrs": 19.7,
+        "gate_status": "COLLECTING"
+      },
+      "X2_50pct_2R_Trail": {
+        "trades": 23,
+        "trades_per_month": 11.5,
+        "win_rate_pct": 30.4,
+        "expectancy_r": 0.006,
+        "net_r": 0.13,
+        "profit_factor": 1.01,
+        "max_dd_r": 9.0,
+        "avg_hold_hrs": 19.7,
+        "gate_status": "COLLECTING"
+      },
+      "Fixed_2R": {
+        "trades": 23,
+        "trades_per_month": 11.5,
+        "win_rate_pct": 30.4,
+        "expectancy_r": -0.087,
+        "net_r": -2.0,
+        "profit_factor": 0.88,
+        "max_dd_r": 9.0,
+        "avg_hold_hrs": 19.7,
+        "gate_status": "COLLECTING"
+      }
+    }
+  },
+  "head_to_head_leader": "1H SWING (X4_Adaptive)"
+}
