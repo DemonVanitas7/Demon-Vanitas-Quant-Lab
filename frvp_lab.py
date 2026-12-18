@@ -168,7 +168,8 @@ def fetch_td_chunk(symbol, interval, start_dt, end_dt, api_key, state, retries=2
         df["datetime"] = pd.to_datetime(df["datetime"], utc=True)
         for col in ["open", "high", "low", "close"]:
             df[col] = pd.to_numeric(df[col], errors="coerce")
-        df["volume"] = pd.to_numeric(df.get("volume", 0.0), errors="coerce").fillna(0.0)
+        df["volume"] = pd.to_numeric(df["volume"], errors="coerce").fillna(0.0) if "volume" in df.columns else 0.0
+
         df = df.dropna(subset=["open", "high", "low", "close"]).sort_values("datetime")
         return df.drop_duplicates(subset=["datetime"]).reset_index(drop=True), False
 
