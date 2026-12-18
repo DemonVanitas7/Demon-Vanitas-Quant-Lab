@@ -39,12 +39,14 @@
     "2026-01",
     "2025-12",
     "2025-11",
-    "2025-10"
+    "2025-10",
+    "2025-09",
+    "2025-08"
   ],
   "skipped": [],
   "api_date_utc": "2026-12-18",
-  "api_calls_today": 42,
-  "last_run_utc": "2026-12-18 19:04 UTC",
+  "api_calls_today": 48,
+  "last_run_utc": "2026-12-18 22:50 UTC",
   "vol_mode_5m": "tpo_proxy",
   "vol_mode_1h": "tpo_proxy"
 }
