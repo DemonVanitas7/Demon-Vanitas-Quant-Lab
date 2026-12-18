@@ -1,0 +1,48 @@
+name: Demon Vanitas Quant Lab v2 (Fast 2H)
+
+on:
+  schedule:
+    - cron: '35 */2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: quant-lab-main
+  cancel-in-progress: false
+
+jobs:
+  quant-lab:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run Upgraded v2 Quant Lab (2 Months/Run)
+        env:
+          TWELVEDATA_API_KEY: ${{ secrets.TWELVEDATA_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python lab_runner.py
+
+      - name: Commit updated state and results
+        run: |
+          mkdir -p state results
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state results
+          if ! git diff --staged --quiet; then
+            git commit -m "Quant Lab v2 update"
+            git pull --rebase origin main
+            git push origin main
+          fi
