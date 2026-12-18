@@ -27,11 +27,13 @@
   ],
   "completed": [
     "2026-11",
-    "2026-10"
+    "2026-10",
+    "2026-09",
+    "2026-08"
   ],
   "skipped": [],
   "api_date_utc": "2026-12-18",
-  "api_calls_today": 18,
+  "api_calls_today": 30,
   "last_forward_utc": "2026-12-18 10:15 UTC",
-  "last_run_utc": "2026-12-18 10:16 UTC"
+  "last_run_utc": "2026-12-18 11:16 UTC"
 }
