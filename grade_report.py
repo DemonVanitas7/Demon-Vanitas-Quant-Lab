@@ -163,6 +163,17 @@ def main():
 
     graded_df, r_col = enrich_dataframe(raw_df, "backtest")
 
+    # Quarantine EMA13/EMA_PULLBACK entries (EMA 13 is exit-only, never entry)
+    _strat = graded_df.get("strategy", pd.Series("", index=graded_df.index)).astype(str).str.upper()
+    _tag = graded_df.get("tag", pd.Series("", index=graded_df.index)).astype(str).str.upper()
+    _ema13_mask = (
+        _strat.isin({"EMA_PULLBACK", "EMA13_PULLBACK", "EMA_13_PULLBACK", "13EMA_RETEST"})
+        | _tag.isin({"EMA_PULLBACK", "EMA13_PULLBACK", "EMA_13_PULLBACK", "13EMA_RETEST"})
+        | (_strat.str.contains("13") & _strat.str.contains("EMA") & _strat.str.contains("PULLBACK|RETEST"))
+    )
+    rejected_ema13_df = graded_df[_ema13_mask].copy()
+    graded_df = graded_df[~_ema13_mask].copy()
+  
     forward_graded = pd.DataFrame()
     if FORWARD_CSV.exists():
         try:
@@ -174,7 +185,8 @@ def main():
 
     # Persist full graded CSV for later analysis
     graded_df.to_csv(GRADED_CSV, index=False)
-
+    rejected_ema13_df.to_csv(RESULTS_DIR / "rejected_ema13_entries.csv", index=False)
+  
     months_done = 0
     if STATE_FILE.exists():
         try:
