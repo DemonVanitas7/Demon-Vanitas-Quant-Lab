@@ -1,8 +1,8 @@
 {
-  "updated_utc": "2026-12-19T03:16:32.563441+00:00",
-  "updated_ist": "2026-12-19 08:46 IST",
-  "months_completed": 22,
-  "total_backtest_trades": 277,
+  "updated_utc": "2026-12-19T05:11:15.666237+00:00",
+  "updated_ist": "2026-12-19 10:41 IST",
+  "months_completed": 23,
+  "total_backtest_trades": 293,
   "total_forward_trades": 39,
   "r_basis": "r_x2",
   "grade_summary": {
@@ -14,10 +14,10 @@
       "key_lesson": "No trades yet."
     },
     "A": {
-      "n": 272,
-      "wr": 34.9,
-      "exp": 0.095,
-      "net": 25.96,
+      "n": 288,
+      "wr": 34.4,
+      "exp": 0.074,
+      "net": 21.38,
       "key_lesson": "A/A+ EMA55_RETEST loss (-1.00R); check for chop flips, anti-chase extension, or red-folder news spike."
     },
     "B": {
@@ -36,182 +36,6 @@
     }
   },
   "recent_trades_journal": [
-    {
-      "month": "2025-12",
-      "symbol": "EUR/USD",
-      "strategy": "SMC_OB_FVG",
-      "direction": "BUY",
-      "score_num": 75,
-      "grade": "A",
-      "result_summary": "WIN (+2.81R)",
-      "why_taken": "strategy=SMC_OB_FVG | direction=BUY",
-      "lesson": "High-grade A execution paid off (+2.81R); banking partials at 1:2R protected gains while letting trend breathe."
-    },
-    {
-      "month": "2025-12",
-      "symbol": "GBP/USD",
-      "strategy": "EMA55_RETEST",
-      "direction": "SELL",
-      "score_num": 77,
-      "grade": "A",
-      "result_summary": "LOSS (-1.00R)",
-      "why_taken": "strategy=EMA55_RETEST | direction=SELL",
-      "lesson": "A/A+ EMA55_RETEST loss (-1.00R); check for chop flips, anti-chase extension, or red-folder news spike."
-    },
-    {
-      "month": "2025-12",
-      "symbol": "GBP/USD",
-      "strategy": "EMA55_RETEST",
-      "direction": "SELL",
-      "score_num": 83,
-      "grade": "A",
-      "result_summary": "LOSS (-1.00R)",
-      "why_taken": "strategy=EMA55_RETEST | direction=SELL",
-      "lesson": "A/A+ EMA55_RETEST loss (-1.00R); check for chop flips, anti-chase extension, or red-folder news spike."
-    },
-    {
-      "month": "2025-12",
-      "symbol": "GBP/USD",
-      "strategy": "SMC_OB_FVG",
-      "direction": "BUY",
-      "score_num": 81,
-      "grade": "A",
-      "result_summary": "LOSS (-1.00R)",
-      "why_taken": "strategy=SMC_OB_FVG | direction=BUY",
-      "lesson": "A/A+ SMC loss (-1.00R); audit HTF bias, FVG mitigation %, and opposing OB proximity."
-    },
-    {
-      "month": "2025-12",
-      "symbol": "USD/JPY",
-      "strategy": "EMA55_RETEST",
-      "direction": "BUY",
-      "score_num": 83,
-      "grade": "A",
-      "result_summary": "LOSS (-1.00R)",
-      "why_taken": "strategy=EMA55_RETEST | direction=BUY",
-      "lesson": "A/A+ EMA55_RETEST loss (-1.00R); check for chop flips, anti-chase extension, or red-folder news spike."
-    },
-    {
-      "month": "2025-12",
-      "symbol": "USD/JPY",
-      "strategy": "EMA55_RETEST",
-      "direction": "BUY",
-      "score_num": 83,
-      "grade": "A",
-      "result_summary": "LOSS (-1.00R)",
-      "why_taken": "strategy=EMA55_RETEST | direction=BUY",
-      "lesson": "A/A+ EMA55_RETEST loss (-1.00R); check for chop flips, anti-chase extension, or red-folder news spike."
-    },
-    {
-      "month": "2025-12",
-      "symbol": "GBP/JPY",
-      "strategy": "EMA55_RETEST",
-      "direction": "BUY",
-      "score_num": 77,
-      "grade": "A",
-      "result_summary": "WIN (+2.74R)",
-      "why_taken": "strategy=EMA55_RETEST | direction=BUY",
-      "lesson": "High-grade A execution paid off (+2.74R); banking partials at 1:2R protected gains while letting trend breathe."
-    },
-    {
-      "month": "2025-12",
-      "symbol": "GBP/JPY",
-      "strategy": "EMA55_RETEST",
-      "direction": "BUY",
-      "score_num": 77,
-      "grade": "A",
-      "result_summary": "WIN (+3.42R)",
-      "why_taken": "strategy=EMA55_RETEST | direction=BUY",
-      "lesson": "High-grade A execution paid off (+3.42R); banking partials at 1:2R protected gains while letting trend breathe."
-    },
-    {
-      "month": "2025-12",
-      "symbol": "XAU/USD",
-      "strategy": "EMA55_RETEST",
-      "direction": "SELL",
-      "score_num": 83,
-      "grade": "A",
-      "result_summary": "LOSS (-1.00R)",
-      "why_taken": "strategy=EMA55_RETEST | direction=SELL",
-      "lesson": "A/A+ EMA55_RETEST loss (-1.00R); check for chop flips, anti-chase extension, or red-folder news spike."
-    },
-    {
-      "month": "2025-12",
-      "symbol": "XAU/USD",
-      "strategy": "EMA55_RETEST",
-      "direction": "BUY",
-      "score_num": 77,
-      "grade": "A",
-      "result_summary": "LOSS (-1.00R)",
-      "why_taken": "strategy=EMA55_RETEST | direction=BUY",
-      "lesson": "A/A+ EMA55_RETEST loss (-1.00R); check for chop flips, anti-chase extension, or red-folder news spike."
-    },
-    {
-      "month": "2025-12",
-      "symbol": "XAU/USD",
-      "strategy": "EMA55_RETEST",
-      "direction": "BUY",
-      "score_num": 83,
-      "grade": "A",
-      "result_summary": "WIN (+1.53R)",
-      "why_taken": "strategy=EMA55_RETEST | direction=BUY",
-      "lesson": "Modest green (+1.53R); verify opposing OB/liquidity clearance and trail rules before sizing up."
-    },
-    {
-      "month": "2025-12",
-      "symbol": "ETH/USD",
-      "strategy": "EMA55_RETEST",
-      "direction": "BUY",
-      "score_num": 83,
-      "grade": "A",
-      "result_summary": "LOSS (-1.00R)",
-      "why_taken": "strategy=EMA55_RETEST | direction=BUY",
-      "lesson": "A/A+ EMA55_RETEST loss (-1.00R); check for chop flips, anti-chase extension, or red-folder news spike."
-    },
-    {
-      "month": "2025-12",
-      "symbol": "ETH/USD",
-      "strategy": "SMC_OB_FVG",
-      "direction": "SELL",
-      "score_num": 81,
-      "grade": "A",
-      "result_summary": "LOSS (-1.00R)",
-      "why_taken": "strategy=SMC_OB_FVG | direction=SELL",
-      "lesson": "A/A+ SMC loss (-1.00R); audit HTF bias, FVG mitigation %, and opposing OB proximity."
-    },
-    {
-      "month": "2025-12",
-      "symbol": "ETH/USD",
-      "strategy": "EMA55_RETEST",
-      "direction": "BUY",
-      "score_num": 83,
-      "grade": "A",
-      "result_summary": "WIN (+2.87R)",
-      "why_taken": "strategy=EMA55_RETEST | direction=BUY",
-      "lesson": "High-grade A execution paid off (+2.87R); banking partials at 1:2R protected gains while letting trend breathe."
-    },
-    {
-      "month": "2025-12",
-      "symbol": "ETH/USD",
-      "strategy": "EMA55_RETEST",
-      "direction": "SELL",
-      "score_num": 87,
-      "grade": "A",
-      "result_summary": "WIN (+1.56R)",
-      "why_taken": "strategy=EMA55_RETEST | direction=SELL",
-      "lesson": "Modest green (+1.56R); verify opposing OB/liquidity clearance and trail rules before sizing up."
-    },
-    {
-      "month": "2025-12",
-      "symbol": "ETH/USD",
-      "strategy": "EMA55_RETEST",
-      "direction": "SELL",
-      "score_num": 83,
-      "grade": "A",
-      "result_summary": "LOSS (-1.00R)",
-      "why_taken": "strategy=EMA55_RETEST | direction=SELL",
-      "lesson": "A/A+ EMA55_RETEST loss (-1.00R); check for chop flips, anti-chase extension, or red-folder news spike."
-    },
     {
       "month": "2025-11",
       "symbol": "EUR/USD",
@@ -1685,122 +1509,65 @@
       "result_summary": "LOSS (-1.00R)",
       "why_taken": "strategy=EMA55_RETEST | direction=BUY",
       "lesson": "A/A+ EMA55_RETEST loss (-1.00R); check for chop flips, anti-chase extension, or red-folder news spike."
-    }
-  ],
-  "priority_a_plus_a_losses": [
-    {
-      "month": "2025-08",
-      "symbol": "ETH/USD",
-      "strategy": "SMC_OB_FVG",
-      "direction": "BUY",
-      "score_num": 89,
-      "grade": "A",
-      "result_summary": "LOSS (-1.00R)",
-      "why_taken": "strategy=SMC_OB_FVG | direction=BUY",
-      "lesson": "A/A+ SMC loss (-1.00R); audit HTF bias, FVG mitigation %, and opposing OB proximity."
     },
     {
-      "month": "2025-08",
-      "symbol": "ETH/USD",
-      "strategy": "EMA55_RETEST",
-      "direction": "SELL",
-      "score_num": 81,
-      "grade": "A",
-      "result_summary": "LOSS (-1.00R)",
-      "why_taken": "strategy=EMA55_RETEST | direction=SELL",
-      "lesson": "A/A+ EMA55_RETEST loss (-1.00R); check for chop flips, anti-chase extension, or red-folder news spike."
-    },
-    {
-      "month": "2025-08",
-      "symbol": "ETH/USD",
-      "strategy": "EMA55_RETEST",
-      "direction": "SELL",
-      "score_num": 77,
-      "grade": "A",
-      "result_summary": "LOSS (-1.00R)",
-      "why_taken": "strategy=EMA55_RETEST | direction=SELL",
-      "lesson": "A/A+ EMA55_RETEST loss (-1.00R); check for chop flips, anti-chase extension, or red-folder news spike."
-    },
-    {
-      "month": "2025-08",
-      "symbol": "ETH/USD",
-      "strategy": "SMC_OB_FVG",
-      "direction": "BUY",
-      "score_num": 81,
-      "grade": "A",
-      "result_summary": "LOSS (-1.00R)",
-      "why_taken": "strategy=SMC_OB_FVG | direction=BUY",
-      "lesson": "A/A+ SMC loss (-1.00R); audit HTF bias, FVG mitigation %, and opposing OB proximity."
-    },
-    {
-      "month": "2025-07",
-      "symbol": "XAU/USD",
-      "strategy": "SMC_OB_FVG",
-      "direction": "SELL",
-      "score_num": 75,
-      "grade": "A",
-      "result_summary": "LOSS (-1.00R)",
-      "why_taken": "strategy=SMC_OB_FVG | direction=SELL",
-      "lesson": "A/A+ SMC loss (-1.00R); audit HTF bias, FVG mitigation %, and opposing OB proximity."
-    },
-    {
-      "month": "2025-07",
-      "symbol": "ETH/USD",
-      "strategy": "EMA55_RETEST",
-      "direction": "SELL",
-      "score_num": 83,
-      "grade": "A",
-      "result_summary": "LOSS (-1.00R)",
-      "why_taken": "strategy=EMA55_RETEST | direction=SELL",
-      "lesson": "A/A+ EMA55_RETEST loss (-1.00R); check for chop flips, anti-chase extension, or red-folder news spike."
-    },
-    {
-      "month": "2025-07",
-      "symbol": "ETH/USD",
-      "strategy": "EMA55_RETEST",
-      "direction": "BUY",
-      "score_num": 83,
-      "grade": "A",
-      "result_summary": "LOSS (-1.00R)",
-      "why_taken": "strategy=EMA55_RETEST | direction=BUY",
-      "lesson": "A/A+ EMA55_RETEST loss (-1.00R); check for chop flips, anti-chase extension, or red-folder news spike."
-    },
-    {
-      "month": "2025-06",
+      "month": "2025-01",
       "symbol": "EUR/USD",
       "strategy": "SMC_OB_FVG",
       "direction": "BUY",
-      "score_num": 77,
+      "score_num": 89,
       "grade": "A",
       "result_summary": "LOSS (-1.00R)",
       "why_taken": "strategy=SMC_OB_FVG | direction=BUY",
       "lesson": "A/A+ SMC loss (-1.00R); audit HTF bias, FVG mitigation %, and opposing OB proximity."
     },
     {
-      "month": "2025-06",
+      "month": "2025-01",
       "symbol": "GBP/USD",
+      "strategy": "EMA55_RETEST",
+      "direction": "SELL",
+      "score_num": 87,
+      "grade": "A",
+      "result_summary": "LOSS (-1.00R)",
+      "why_taken": "strategy=EMA55_RETEST | direction=SELL",
+      "lesson": "A/A+ EMA55_RETEST loss (-1.00R); check for chop flips, anti-chase extension, or red-folder news spike."
+    },
+    {
+      "month": "2025-01",
+      "symbol": "GBP/USD",
+      "strategy": "EMA55_RETEST",
+      "direction": "BUY",
+      "score_num": 77,
+      "grade": "A",
+      "result_summary": "LOSS (-1.00R)",
+      "why_taken": "strategy=EMA55_RETEST | direction=BUY",
+      "lesson": "A/A+ EMA55_RETEST loss (-1.00R); check for chop flips, anti-chase extension, or red-folder news spike."
+    },
+    {
+      "month": "2025-01",
+      "symbol": "GBP/USD",
+      "strategy": "EMA55_RETEST",
+      "direction": "BUY",
+      "score_num": 83,
+      "grade": "A",
+      "result_summary": "LOSS (-1.00R)",
+      "why_taken": "strategy=EMA55_RETEST | direction=BUY",
+      "lesson": "A/A+ EMA55_RETEST loss (-1.00R); check for chop flips, anti-chase extension, or red-folder news spike."
+    },
+    {
+      "month": "2025-01",
+      "symbol": "USD/JPY",
       "strategy": "SMC_OB_FVG",
       "direction": "BUY",
-      "score_num": 81,
+      "score_num": 89,
       "grade": "A",
-      "result_summary": "LOSS (-1.00R)",
+      "result_summary": "WIN (+1.81R)",
       "why_taken": "strategy=SMC_OB_FVG | direction=BUY",
-      "lesson": "A/A+ SMC loss (-1.00R); audit HTF bias, FVG mitigation %, and opposing OB proximity."
+      "lesson": "Modest green (+1.81R); verify opposing OB/liquidity clearance and trail rules before sizing up."
     },
     {
-      "month": "2025-06",
-      "symbol": "GBP/USD",
-      "strategy": "EMA55_RETEST",
-      "direction": "BUY",
-      "score_num": 81,
-      "grade": "A",
-      "result_summary": "LOSS (-1.00R)",
-      "why_taken": "strategy=EMA55_RETEST | direction=BUY",
-      "lesson": "A/A+ EMA55_RETEST loss (-1.00R); check for chop flips, anti-chase extension, or red-folder news spike."
-    },
-    {
-      "month": "2025-06",
-      "symbol": "GBP/USD",
+      "month": "2025-01",
+      "symbol": "USD/JPY",
       "strategy": "EMA55_RETEST",
       "direction": "BUY",
       "score_num": 77,
@@ -1810,16 +1577,117 @@
       "lesson": "A/A+ EMA55_RETEST loss (-1.00R); check for chop flips, anti-chase extension, or red-folder news spike."
     },
     {
-      "month": "2025-06",
+      "month": "2025-01",
+      "symbol": "USD/JPY",
+      "strategy": "EMA55_RETEST",
+      "direction": "SELL",
+      "score_num": 87,
+      "grade": "A",
+      "result_summary": "LOSS (-1.00R)",
+      "why_taken": "strategy=EMA55_RETEST | direction=SELL",
+      "lesson": "A/A+ EMA55_RETEST loss (-1.00R); check for chop flips, anti-chase extension, or red-folder news spike."
+    },
+    {
+      "month": "2025-01",
       "symbol": "USD/JPY",
       "strategy": "SMC_OB_FVG",
       "direction": "SELL",
-      "score_num": 89,
+      "score_num": 81,
+      "grade": "A",
+      "result_summary": "WIN (+1.79R)",
+      "why_taken": "strategy=SMC_OB_FVG | direction=SELL",
+      "lesson": "Modest green (+1.79R); verify opposing OB/liquidity clearance and trail rules before sizing up."
+    },
+    {
+      "month": "2025-01",
+      "symbol": "GBP/JPY",
+      "strategy": "EMA55_RETEST",
+      "direction": "SELL",
+      "score_num": 77,
+      "grade": "A",
+      "result_summary": "WIN (+2.82R)",
+      "why_taken": "strategy=EMA55_RETEST | direction=SELL",
+      "lesson": "High-grade A execution paid off (+2.82R); banking partials at 1:2R protected gains while letting trend breathe."
+    },
+    {
+      "month": "2025-01",
+      "symbol": "GBP/JPY",
+      "strategy": "SMC_OB_FVG",
+      "direction": "BUY",
+      "score_num": 75,
+      "grade": "A",
+      "result_summary": "LOSS (-1.00R)",
+      "why_taken": "strategy=SMC_OB_FVG | direction=BUY",
+      "lesson": "A/A+ SMC loss (-1.00R); audit HTF bias, FVG mitigation %, and opposing OB proximity."
+    },
+    {
+      "month": "2025-01",
+      "symbol": "GBP/JPY",
+      "strategy": "EMA55_RETEST",
+      "direction": "SELL",
+      "score_num": 83,
+      "grade": "A",
+      "result_summary": "LOSS (-1.00R)",
+      "why_taken": "strategy=EMA55_RETEST | direction=SELL",
+      "lesson": "A/A+ EMA55_RETEST loss (-1.00R); check for chop flips, anti-chase extension, or red-folder news spike."
+    },
+    {
+      "month": "2025-01",
+      "symbol": "XAU/USD",
+      "strategy": "EMA55_RETEST",
+      "direction": "BUY",
+      "score_num": 77,
+      "grade": "A",
+      "result_summary": "WIN (+1.00R)",
+      "why_taken": "strategy=EMA55_RETEST | direction=BUY",
+      "lesson": "Modest green (+1.00R); verify opposing OB/liquidity clearance and trail rules before sizing up."
+    },
+    {
+      "month": "2025-01",
+      "symbol": "XAU/USD",
+      "strategy": "SMC_OB_FVG",
+      "direction": "SELL",
+      "score_num": 81,
       "grade": "A",
       "result_summary": "LOSS (-1.00R)",
       "why_taken": "strategy=SMC_OB_FVG | direction=SELL",
       "lesson": "A/A+ SMC loss (-1.00R); audit HTF bias, FVG mitigation %, and opposing OB proximity."
     },
+    {
+      "month": "2025-01",
+      "symbol": "ETH/USD",
+      "strategy": "EMA55_RETEST",
+      "direction": "SELL",
+      "score_num": 77,
+      "grade": "A",
+      "result_summary": "LOSS (-1.00R)",
+      "why_taken": "strategy=EMA55_RETEST | direction=SELL",
+      "lesson": "A/A+ EMA55_RETEST loss (-1.00R); check for chop flips, anti-chase extension, or red-folder news spike."
+    },
+    {
+      "month": "2025-01",
+      "symbol": "ETH/USD",
+      "strategy": "EMA55_RETEST",
+      "direction": "SELL",
+      "score_num": 87,
+      "grade": "A",
+      "result_summary": "LOSS (-1.00R)",
+      "why_taken": "strategy=EMA55_RETEST | direction=SELL",
+      "lesson": "A/A+ EMA55_RETEST loss (-1.00R); check for chop flips, anti-chase extension, or red-folder news spike."
+    },
+    {
+      "month": "2025-01",
+      "symbol": "ETH/USD",
+      "strategy": "SMC_OB_FVG",
+      "direction": "BUY",
+      "score_num": 81,
+      "grade": "A",
+      "result_summary": "LOSS (-1.00R)",
+      "why_taken": "strategy=SMC_OB_FVG | direction=BUY",
+      "lesson": "A/A+ SMC loss (-1.00R); audit HTF bias, FVG mitigation %, and opposing OB proximity."
+    }
+  ],
+  "priority_a_plus_a_losses": [
     {
       "month": "2025-06",
       "symbol": "GBP/JPY",
@@ -2237,6 +2105,138 @@
       "result_summary": "LOSS (-1.00R)",
       "why_taken": "strategy=EMA55_RETEST | direction=BUY",
       "lesson": "A/A+ EMA55_RETEST loss (-1.00R); check for chop flips, anti-chase extension, or red-folder news spike."
+    },
+    {
+      "month": "2025-01",
+      "symbol": "EUR/USD",
+      "strategy": "SMC_OB_FVG",
+      "direction": "BUY",
+      "score_num": 89,
+      "grade": "A",
+      "result_summary": "LOSS (-1.00R)",
+      "why_taken": "strategy=SMC_OB_FVG | direction=BUY",
+      "lesson": "A/A+ SMC loss (-1.00R); audit HTF bias, FVG mitigation %, and opposing OB proximity."
+    },
+    {
+      "month": "2025-01",
+      "symbol": "GBP/USD",
+      "strategy": "EMA55_RETEST",
+      "direction": "SELL",
+      "score_num": 87,
+      "grade": "A",
+      "result_summary": "LOSS (-1.00R)",
+      "why_taken": "strategy=EMA55_RETEST | direction=SELL",
+      "lesson": "A/A+ EMA55_RETEST loss (-1.00R); check for chop flips, anti-chase extension, or red-folder news spike."
+    },
+    {
+      "month": "2025-01",
+      "symbol": "GBP/USD",
+      "strategy": "EMA55_RETEST",
+      "direction": "BUY",
+      "score_num": 77,
+      "grade": "A",
+      "result_summary": "LOSS (-1.00R)",
+      "why_taken": "strategy=EMA55_RETEST | direction=BUY",
+      "lesson": "A/A+ EMA55_RETEST loss (-1.00R); check for chop flips, anti-chase extension, or red-folder news spike."
+    },
+    {
+      "month": "2025-01",
+      "symbol": "GBP/USD",
+      "strategy": "EMA55_RETEST",
+      "direction": "BUY",
+      "score_num": 83,
+      "grade": "A",
+      "result_summary": "LOSS (-1.00R)",
+      "why_taken": "strategy=EMA55_RETEST | direction=BUY",
+      "lesson": "A/A+ EMA55_RETEST loss (-1.00R); check for chop flips, anti-chase extension, or red-folder news spike."
+    },
+    {
+      "month": "2025-01",
+      "symbol": "USD/JPY",
+      "strategy": "EMA55_RETEST",
+      "direction": "BUY",
+      "score_num": 77,
+      "grade": "A",
+      "result_summary": "LOSS (-1.00R)",
+      "why_taken": "strategy=EMA55_RETEST | direction=BUY",
+      "lesson": "A/A+ EMA55_RETEST loss (-1.00R); check for chop flips, anti-chase extension, or red-folder news spike."
+    },
+    {
+      "month": "2025-01",
+      "symbol": "USD/JPY",
+      "strategy": "EMA55_RETEST",
+      "direction": "SELL",
+      "score_num": 87,
+      "grade": "A",
+      "result_summary": "LOSS (-1.00R)",
+      "why_taken": "strategy=EMA55_RETEST | direction=SELL",
+      "lesson": "A/A+ EMA55_RETEST loss (-1.00R); check for chop flips, anti-chase extension, or red-folder news spike."
+    },
+    {
+      "month": "2025-01",
+      "symbol": "GBP/JPY",
+      "strategy": "SMC_OB_FVG",
+      "direction": "BUY",
+      "score_num": 75,
+      "grade": "A",
+      "result_summary": "LOSS (-1.00R)",
+      "why_taken": "strategy=SMC_OB_FVG | direction=BUY",
+      "lesson": "A/A+ SMC loss (-1.00R); audit HTF bias, FVG mitigation %, and opposing OB proximity."
+    },
+    {
+      "month": "2025-01",
+      "symbol": "GBP/JPY",
+      "strategy": "EMA55_RETEST",
+      "direction": "SELL",
+      "score_num": 83,
+      "grade": "A",
+      "result_summary": "LOSS (-1.00R)",
+      "why_taken": "strategy=EMA55_RETEST | direction=SELL",
+      "lesson": "A/A+ EMA55_RETEST loss (-1.00R); check for chop flips, anti-chase extension, or red-folder news spike."
+    },
+    {
+      "month": "2025-01",
+      "symbol": "XAU/USD",
+      "strategy": "SMC_OB_FVG",
+      "direction": "SELL",
+      "score_num": 81,
+      "grade": "A",
+      "result_summary": "LOSS (-1.00R)",
+      "why_taken": "strategy=SMC_OB_FVG | direction=SELL",
+      "lesson": "A/A+ SMC loss (-1.00R); audit HTF bias, FVG mitigation %, and opposing OB proximity."
+    },
+    {
+      "month": "2025-01",
+      "symbol": "ETH/USD",
+      "strategy": "EMA55_RETEST",
+      "direction": "SELL",
+      "score_num": 77,
+      "grade": "A",
+      "result_summary": "LOSS (-1.00R)",
+      "why_taken": "strategy=EMA55_RETEST | direction=SELL",
+      "lesson": "A/A+ EMA55_RETEST loss (-1.00R); check for chop flips, anti-chase extension, or red-folder news spike."
+    },
+    {
+      "month": "2025-01",
+      "symbol": "ETH/USD",
+      "strategy": "EMA55_RETEST",
+      "direction": "SELL",
+      "score_num": 87,
+      "grade": "A",
+      "result_summary": "LOSS (-1.00R)",
+      "why_taken": "strategy=EMA55_RETEST | direction=SELL",
+      "lesson": "A/A+ EMA55_RETEST loss (-1.00R); check for chop flips, anti-chase extension, or red-folder news spike."
+    },
+    {
+      "month": "2025-01",
+      "symbol": "ETH/USD",
+      "strategy": "SMC_OB_FVG",
+      "direction": "BUY",
+      "score_num": 81,
+      "grade": "A",
+      "result_summary": "LOSS (-1.00R)",
+      "why_taken": "strategy=SMC_OB_FVG | direction=BUY",
+      "lesson": "A/A+ SMC loss (-1.00R); audit HTF bias, FVG mitigation %, and opposing OB proximity."
     }
   ]
 }

@@ -47,11 +47,12 @@
     "2025-05",
     "2025-04",
     "2025-03",
-    "2025-02"
+    "2025-02",
+    "2025-01"
   ],
   "skipped": [],
   "api_date_utc": "2026-12-19",
-  "api_calls_today": 42,
+  "api_calls_today": 48,
   "last_forward_utc": "2026-12-19 01:36 UTC",
-  "last_run_utc": "2026-12-19 03:16 UTC"
+  "last_run_utc": "2026-12-19 05:11 UTC"
 }
