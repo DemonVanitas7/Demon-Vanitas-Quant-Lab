@@ -1,27 +1,27 @@
 {
-  "updated_ist": "2026-12-27 20:34 IST",
-  "progress_months": "16/23",
+  "updated_ist": "2026-12-27 22:36 IST",
+  "progress_months": "18/23",
   "ref_account_usd": 10000.0,
   "risk_pct": 0.005,
   "boxes": {
     "BOX0_BASE_SMC": {
-      "trades": 56,
-      "trades_per_mo": 3.5,
-      "wr_pct": 30.4,
-      "exp_r_gross": -0.07,
-      "exp_r_net": -0.084,
-      "net_r": -4.68,
-      "net_usd": -234.04,
-      "total_comm_usd": 38.35,
+      "trades": 62,
+      "trades_per_mo": 3.44,
+      "wr_pct": 30.6,
+      "exp_r_gross": -0.073,
+      "exp_r_net": -0.086,
+      "net_r": -5.36,
+      "net_usd": -267.73,
+      "total_comm_usd": 41.4,
       "pf": 0.88,
       "max_dd_r": 13.99,
       "max_dd_pct": 7.0,
-      "avg_hold_hrs": 33.9,
-      "x2_net_r": -3.07
+      "avg_hold_hrs": 33.7,
+      "x2_net_r": -3.98
     },
     "BOX1_KILLZONE": {
       "trades": 16,
-      "trades_per_mo": 1.0,
+      "trades_per_mo": 0.89,
       "wr_pct": 25.0,
       "exp_r_gross": -0.302,
       "exp_r_net": -0.317,
@@ -35,19 +35,19 @@
       "x2_net_r": -4.61
     },
     "BOX2_INDUCEMENT": {
-      "trades": 18,
-      "trades_per_mo": 1.12,
+      "trades": 21,
+      "trades_per_mo": 1.17,
       "wr_pct": 33.3,
-      "exp_r_gross": 0.069,
-      "exp_r_net": 0.053,
-      "net_r": 0.96,
-      "net_usd": 47.82,
-      "total_comm_usd": 14.6,
-      "pf": 1.08,
-      "max_dd_r": 4.24,
-      "max_dd_pct": 2.12,
-      "avg_hold_hrs": 32.7,
-      "x2_net_r": 2.08
+      "exp_r_gross": 0.049,
+      "exp_r_net": 0.034,
+      "net_r": 0.71,
+      "net_usd": 35.68,
+      "total_comm_usd": 15.85,
+      "pf": 1.05,
+      "max_dd_r": 4.42,
+      "max_dd_pct": 2.21,
+      "avg_hold_hrs": 32.9,
+      "x2_net_r": 1.61
     }
   },
   "verdicts": {
@@ -57,29 +57,29 @@
     },
     "BOX1_KILLZONE": {
       "status": "COLLECTING",
-      "note": "Progress 16/23 months; hold judgment until full dataset finishes."
+      "note": "Progress 18/23 months; hold judgment until full dataset finishes."
     },
     "BOX2_INDUCEMENT": {
       "status": "COLLECTING",
-      "note": "Progress 16/23 months; hold judgment until full dataset finishes."
+      "note": "Progress 18/23 months; hold judgment until full dataset finishes."
     }
   },
   "pairs": {
     "GBP/USD": {
       "BOX0_BASE_SMC": {
-        "trades": 9,
+        "trades": 10,
         "trades_per_mo": 0.56,
-        "wr_pct": 55.6,
-        "exp_r_gross": 0.945,
-        "exp_r_net": 0.927,
-        "net_r": 8.34,
-        "net_usd": 417.19,
-        "total_comm_usd": 8.2,
-        "pf": 3.05,
+        "wr_pct": 50.0,
+        "exp_r_gross": 0.751,
+        "exp_r_net": 0.733,
+        "net_r": 7.33,
+        "net_usd": 366.34,
+        "total_comm_usd": 9.05,
+        "pf": 2.44,
         "max_dd_r": 2.03,
         "max_dd_pct": 1.01,
-        "avg_hold_hrs": 37.1,
-        "x2_net_r": 8.36
+        "avg_hold_hrs": 34.3,
+        "x2_net_r": 7.35
       },
       "BOX1_KILLZONE": {
         "trades": 0,
@@ -98,7 +98,7 @@
       },
       "BOX2_INDUCEMENT": {
         "trades": 3,
-        "trades_per_mo": 0.19,
+        "trades_per_mo": 0.17,
         "wr_pct": 66.7,
         "exp_r_gross": 1.588,
         "exp_r_net": 1.569,
@@ -114,23 +114,23 @@
     },
     "EUR/USD": {
       "BOX0_BASE_SMC": {
-        "trades": 14,
-        "trades_per_mo": 0.88,
-        "wr_pct": 35.7,
-        "exp_r_gross": -0.005,
-        "exp_r_net": -0.025,
-        "net_r": -0.35,
-        "net_usd": -17.53,
-        "total_comm_usd": 14.35,
-        "pf": 0.96,
+        "trades": 15,
+        "trades_per_mo": 0.83,
+        "wr_pct": 33.3,
+        "exp_r_gross": -0.071,
+        "exp_r_net": -0.091,
+        "net_r": -1.37,
+        "net_usd": -68.38,
+        "total_comm_usd": 15.2,
+        "pf": 0.87,
         "max_dd_r": 7.16,
         "max_dd_pct": 3.58,
-        "avg_hold_hrs": 39.6,
-        "x2_net_r": 0.7
+        "avg_hold_hrs": 37.5,
+        "x2_net_r": -0.32
       },
       "BOX1_KILLZONE": {
         "trades": 5,
-        "trades_per_mo": 0.31,
+        "trades_per_mo": 0.28,
         "wr_pct": 40.0,
         "exp_r_gross": 0.095,
         "exp_r_net": 0.072,
@@ -145,7 +145,7 @@
       },
       "BOX2_INDUCEMENT": {
         "trades": 7,
-        "trades_per_mo": 0.44,
+        "trades_per_mo": 0.39,
         "wr_pct": 57.1,
         "exp_r_gross": 0.64,
         "exp_r_net": 0.62,
@@ -161,23 +161,23 @@
     },
     "USD/JPY": {
       "BOX0_BASE_SMC": {
-        "trades": 5,
-        "trades_per_mo": 0.31,
-        "wr_pct": 40.0,
-        "exp_r_gross": 0.349,
-        "exp_r_net": 0.318,
-        "net_r": 1.59,
-        "net_usd": 79.44,
-        "total_comm_usd": 7.8,
-        "pf": 1.51,
+        "trades": 6,
+        "trades_per_mo": 0.33,
+        "wr_pct": 33.3,
+        "exp_r_gross": 0.124,
+        "exp_r_net": 0.096,
+        "net_r": 0.58,
+        "net_usd": 28.94,
+        "total_comm_usd": 8.3,
+        "pf": 1.14,
         "max_dd_r": 3.11,
         "max_dd_pct": 1.55,
-        "avg_hold_hrs": 33.0,
-        "x2_net_r": 1.58
+        "avg_hold_hrs": 29.3,
+        "x2_net_r": 0.57
       },
       "BOX1_KILLZONE": {
         "trades": 2,
-        "trades_per_mo": 0.12,
+        "trades_per_mo": 0.11,
         "wr_pct": 0.0,
         "exp_r_gross": -1.0,
         "exp_r_net": -1.038,
@@ -191,40 +191,40 @@
         "x2_net_r": -2.08
       },
       "BOX2_INDUCEMENT": {
-        "trades": 2,
-        "trades_per_mo": 0.12,
+        "trades": 3,
+        "trades_per_mo": 0.17,
         "wr_pct": 0.0,
         "exp_r_gross": -1.0,
-        "exp_r_net": -1.035,
-        "net_r": -2.07,
-        "net_usd": -103.55,
-        "total_comm_usd": 3.55,
+        "exp_r_net": -1.027,
+        "net_r": -3.08,
+        "net_usd": -154.05,
+        "total_comm_usd": 4.05,
         "pf": 0.0,
-        "max_dd_r": 2.07,
-        "max_dd_pct": 1.03,
-        "avg_hold_hrs": 24.0,
-        "x2_net_r": -2.07
+        "max_dd_r": 3.08,
+        "max_dd_pct": 1.54,
+        "avg_hold_hrs": 19.7,
+        "x2_net_r": -3.08
       }
     },
     "GBP/JPY": {
       "BOX0_BASE_SMC": {
-        "trades": 10,
-        "trades_per_mo": 0.62,
-        "wr_pct": 0.0,
-        "exp_r_gross": -1.0,
-        "exp_r_net": -1.013,
-        "net_r": -10.13,
-        "net_usd": -506.4,
-        "total_comm_usd": 6.4,
-        "pf": 0.0,
+        "trades": 11,
+        "trades_per_mo": 0.61,
+        "wr_pct": 9.1,
+        "exp_r_gross": -0.747,
+        "exp_r_net": -0.76,
+        "net_r": -8.36,
+        "net_usd": -417.89,
+        "total_comm_usd": 7.0,
+        "pf": 0.17,
         "max_dd_r": 10.13,
         "max_dd_pct": 5.07,
-        "avg_hold_hrs": 36.2,
-        "x2_net_r": -10.13
+        "avg_hold_hrs": 38.6,
+        "x2_net_r": -8.58
       },
       "BOX1_KILLZONE": {
         "trades": 3,
-        "trades_per_mo": 0.19,
+        "trades_per_mo": 0.17,
         "wr_pct": 0.0,
         "exp_r_gross": -1.0,
         "exp_r_net": -1.014,
@@ -238,40 +238,40 @@
         "x2_net_r": -3.04
       },
       "BOX2_INDUCEMENT": {
-        "trades": 1,
-        "trades_per_mo": 0.06,
-        "wr_pct": 0.0,
-        "exp_r_gross": -1.0,
-        "exp_r_net": -1.012,
-        "net_r": -1.01,
-        "net_usd": -50.6,
-        "total_comm_usd": 0.6,
-        "pf": 0.0,
+        "trades": 2,
+        "trades_per_mo": 0.11,
+        "wr_pct": 50.0,
+        "exp_r_gross": 0.391,
+        "exp_r_net": 0.379,
+        "net_r": 0.76,
+        "net_usd": 37.91,
+        "total_comm_usd": 1.2,
+        "pf": 1.75,
         "max_dd_r": 1.01,
         "max_dd_pct": 0.51,
-        "avg_hold_hrs": 47.0,
-        "x2_net_r": -1.01
+        "avg_hold_hrs": 55.0,
+        "x2_net_r": 0.53
       }
     },
     "XAU/USD": {
       "BOX0_BASE_SMC": {
-        "trades": 18,
-        "trades_per_mo": 1.12,
-        "wr_pct": 27.8,
-        "exp_r_gross": -0.228,
-        "exp_r_net": -0.23,
-        "net_r": -4.13,
-        "net_usd": -206.74,
-        "total_comm_usd": 1.6,
-        "pf": 0.68,
-        "max_dd_r": 9.96,
-        "max_dd_pct": 4.98,
-        "avg_hold_hrs": 26.9,
-        "x2_net_r": -3.59
+        "trades": 20,
+        "trades_per_mo": 1.11,
+        "wr_pct": 30.0,
+        "exp_r_gross": -0.175,
+        "exp_r_net": -0.177,
+        "net_r": -3.53,
+        "net_usd": -176.74,
+        "total_comm_usd": 1.85,
+        "pf": 0.75,
+        "max_dd_r": 10.96,
+        "max_dd_pct": 5.48,
+        "avg_hold_hrs": 29.1,
+        "x2_net_r": -3.0
       },
       "BOX1_KILLZONE": {
         "trades": 6,
-        "trades_per_mo": 0.38,
+        "trades_per_mo": 0.33,
         "wr_pct": 33.3,
         "exp_r_gross": -0.051,
         "exp_r_net": -0.053,
@@ -285,19 +285,19 @@
         "x2_net_r": -1.0
       },
       "BOX2_INDUCEMENT": {
-        "trades": 5,
-        "trades_per_mo": 0.31,
+        "trades": 6,
+        "trades_per_mo": 0.33,
         "wr_pct": 0.0,
         "exp_r_gross": -1.0,
         "exp_r_net": -1.002,
-        "net_r": -5.01,
-        "net_usd": -250.5,
-        "total_comm_usd": 0.5,
+        "net_r": -6.01,
+        "net_usd": -300.65,
+        "total_comm_usd": 0.65,
         "pf": 0.0,
-        "max_dd_r": 5.01,
-        "max_dd_pct": 2.5,
-        "avg_hold_hrs": 23.4,
-        "x2_net_r": -5.01
+        "max_dd_r": 6.01,
+        "max_dd_pct": 3.0,
+        "avg_hold_hrs": 24.2,
+        "x2_net_r": -6.01
       }
     }
   }
