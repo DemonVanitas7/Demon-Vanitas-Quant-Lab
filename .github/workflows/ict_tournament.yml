@@ -4,8 +4,8 @@ on:
   workflow_dispatch:
   # Uncomment the schedule below ONLY when you want automatic 2-hourly progression.
   # Keeping manual-first avoids accidental API usage while you verify your first run.
-  # schedule:
-  #   - cron: "35 */2 * * *"
+  schedule:
+     -  cron: "35 */2 * * *"
 
 permissions:
   contents: write
